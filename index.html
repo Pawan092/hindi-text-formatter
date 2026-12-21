@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Hindi Text Formatter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div class="brand-mark">Aa</div>
+      <p class="eyebrow">मुफ़्त हिंदी टूल</p>
+      <h1>Hindi Text Formatter</h1>
+      <p class="subtitle">अतिरिक्त स्पेस हटाएँ, दोहराई गई लाइनें साफ़ करें और टेक्स्ट को व्यवस्थित करें।</p>
+    </header>
+
+    <section class="panel">
+      <label for="inputText">अपना टेक्स्ट यहाँ डालें</label>
+      <textarea id="inputText" rows="7" placeholder="यहाँ हिंदी या कोई भी टेक्स्ट पेस्ट करें..."></textarea>
+
+      <div class="options">
+        <label class="check"><input type="checkbox" id="trimLines" checked> हर लाइन के आगे-पीछे की खाली जगह हटाएँ</label>
+        <label class="check"><input type="checkbox" id="removeBlank" checked> अतिरिक्त खाली लाइनें हटाएँ</label>
+        <label class="check"><input type="checkbox" id="paragraphs"> पैराग्राफ के बीच एक खाली लाइन रखें</label>
+        <label class="check"><input type="checkbox" id="removeDuplicates"> दोहराई गई लाइनें हटाएँ</label>
+        <label class="check"><input type="checkbox" id="punctuationSpacing" checked> विराम-चिह्नों के आसपास की गलत स्पेस ठीक करें</label>
+        <label class="check"><input type="checkbox" id="joinLines"> लाइन ब्रेक हटाकर टेक्स्ट एक साथ जोड़ें</label>
+      </div>
+
+      <div class="actions">
+        <button id="formatBtn" class="primary">टेक्स्ट साफ़ करें</button>
+        <button id="clearBtn" class="secondary">साफ़ करें</button>
+      </div>
+    </section>
+
+    <section class="panel result-panel">
+      <div class="result-heading">
+        <label for="outputText">तैयार टेक्स्ट</label>
+        <span id="count">0 अक्षर</span>
+      </div>
+      <textarea id="outputText" rows="7" placeholder="आपका साफ़ किया हुआ टेक्स्ट यहाँ दिखेगा..." readonly></textarea>
+      <button id="copyBtn" class="primary full">टेक्स्ट कॉपी करें</button>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <footer>
+      <p>आपका टेक्स्ट इसी ब्राउज़र में प्रोसेस होता है। यह वेबसाइट किसी सर्वर पर टेक्स्ट नहीं भेजती।</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
